@@ -1,1 +1,1 @@
-Welcome to the react-places-autocomplete wiki!
+Welcome to the react-places-autocomplete wiki.!
